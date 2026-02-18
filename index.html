@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>関 学 | Manabu Seki</title>
+  <meta name="description" content="関 学のデジタル名刺です。株式会社MIXIでソフトウェアエンジニアとして活動しています。">
+
+  <!-- OGP -->
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="関 学 | Manabu Seki">
+  <meta property="og:description" content="株式会社MIXI / みてね事業本部 みてねプロダクト開発部のソフトウェアエンジニア。">
+  <meta property="og:url" content="https://manabuseki.github.io/profile/">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:site_name" content="Manabu Seki Profile">
+  <meta property="profile:first_name" content="Manabu">
+  <meta property="profile:last_name" content="Seki">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:site" content="@Gaku07jp">
+  <meta name="twitter:creator" content="@Gaku07jp">
+  <meta name="twitter:title" content="関 学 | Manabu Seki">
+  <meta name="twitter:description" content="株式会社MIXI / みてね事業本部 みてねプロダクト開発部のソフトウェアエンジニア。">
+
+  <!-- Favicon -->
+  <link rel="icon" href="assets/images/favicon.ico">
+
+  <!-- Tailwind CSS (ビルド済み) -->
+  <link rel="stylesheet" href="dist/output.css">
+</head>
+<body class="min-h-screen bg-gray-100 flex items-center justify-center p-4">
+
+  <main class="w-full max-w-md bg-white rounded-2xl shadow-lg overflow-hidden">
+
+    <!-- =============================
+         セクション1: 基本情報ヘッダー
+         ============================= -->
+    <section class="bg-gradient-to-b from-orange-500 to-orange-400 px-6 pt-10 pb-8 text-center text-white">
+
+      <!-- プロフィール写真 -->
+      <div class="relative inline-block mb-4">
+        <img
+          src="assets/images/avater.png"
+          alt="関 学のプロフィール写真"
+          width="96"
+          height="96"
+          class="w-24 h-24 rounded-full object-cover ring-4 ring-white ring-offset-2 ring-offset-orange-400"
+          onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+        >
+        <!-- フォールバック: 写真がない場合のイニシャル表示 -->
+        <div class="w-24 h-24 rounded-full ring-4 ring-white ring-offset-2 ring-offset-orange-400 bg-orange-200 items-center justify-center text-3xl font-bold text-orange-700 hidden" aria-hidden="true">
+          関
+        </div>
+      </div>
+
+      <!-- 名前 -->
+      <h1 class="text-2xl font-bold tracking-wide">関 学</h1>
+      <p class="text-orange-100 text-sm mt-0.5">Manabu Seki</p>
+
+      <!-- 会社・役職 -->
+      <div class="mt-3 space-y-0.5">
+        <p class="text-sm font-medium text-orange-50">株式会社MIXI</p>
+        <p class="text-xs text-orange-100">みてね事業本部 みてねプロダクト開発部</p>
+      </div>
+
+      <!-- 自己紹介 -->
+      <p class="mt-4 text-sm text-orange-50 leading-relaxed max-w-xs mx-auto">
+        ソフトウェアエンジニアです。<br>
+        みてねのプロダクト開発をしています。
+      </p>
+    </section>
+
+    <!-- =============================
+         セクション2: SNS・連絡先リンク
+         ============================= -->
+    <section class="px-6 py-6">
+      <h2 class="text-xs font-semibold text-gray-400 uppercase tracking-widest mb-4 text-center">SNS・連絡先</h2>
+
+      <div class="grid grid-cols-2 gap-3">
+
+        <!-- X (Twitter) -->
+        <a
+          href="https://x.com/Gaku07jp"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex flex-col items-center gap-2 p-3 rounded-xl bg-gray-50 hover:bg-gray-100 active:scale-95 transition-all min-h-[72px] justify-center"
+          aria-label="X (Twitter) プロフィール"
+        >
+          <!-- X ロゴ SVG -->
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#000000"/>
+            <path d="M17.53 14.56L23.46 8h-1.4l-5.15 5.84L12.7 8H8l6.22 8.9L8 24h1.4l5.44-6.17L19.3 24H24l-6.47-9.44zm-1.93 2.18-.63-.88-5.01-7.17h2.16l4.04 5.79.63.88 5.27 7.55h-2.16l-4.3-6.17z" fill="white"/>
+          </svg>
+          <span class="text-xs font-medium text-gray-600">X</span>
+        </a>
+
+        <!-- mixi2 -->
+        <a
+          href="https://mixi.social/@gxue"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="flex flex-col items-center gap-2 p-3 rounded-xl bg-gray-50 hover:bg-orange-50 active:scale-95 transition-all min-h-[72px] justify-center"
+          aria-label="mixi2 プロフィール"
+        >
+          <!-- mixi2 公式ロゴ SVG -->
+          <svg width="28" height="28" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M0 8C0 3.58172 3.58172 0 8 0H40C44.4183 0 48 3.58172 48 8V40C48 44.4183 44.4183 48 40 48H8C3.58172 48 0 44.4183 0 40V8Z" fill="white"/>
+            <path d="M39.6362 17.6302C36.4764 5.90385 27.339 24.2027 23.6663 14.0177C21.1375 7.00689 10.7357 15.0557 8.21651 24.8217C6.77149 30.4212 9.58929 34.012 16.971 29.2362C22.845 25.4358 26.4624 26.4064 25.8338 33.1884C25.5544 36.2037 29.0418 38.5157 34.1596 35.2981C39.9541 31.6567 41.3679 24.0727 39.6338 17.6327L39.6362 17.6302Z" fill="url(#mixi2-grad)"/>
+            <defs>
+              <linearGradient id="mixi2-grad" x1="14.6252" y1="15.2098" x2="36.698" y2="33.3449" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#FF79A1"/>
+                <stop offset="1" stop-color="#FF9A00"/>
+              </linearGradient>
+            </defs>
+          </svg>
+          <span class="text-xs font-medium text-gray-600">mixi2</span>
+        </a>
+
+      </div>
+
+      <!-- GitHub (フル幅) -->
+      <a
+        href="https://github.com/ManabuSeki"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="flex items-center gap-3 p-4 mt-3 rounded-xl bg-gray-50 hover:bg-gray-100 active:scale-95 transition-all"
+        aria-label="GitHub プロフィール"
+      >
+        <!-- GitHub ロゴ SVG -->
+        <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect width="32" height="32" rx="8" fill="#24292e"/>
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M16 7a9 9 0 00-2.845 17.54c.45.083.615-.196.615-.434l-.012-1.694c-2.505.544-3.033-1.207-3.033-1.207-.41-1.04-1-1.318-1-1.318-.817-.558.062-.547.062-.547.903.063 1.38.929 1.38.929.803 1.375 2.107.978 2.62.748.08-.582.314-.979.571-1.203-2-.227-4.103-1-4.103-4.453 0-.984.351-1.787.928-2.417-.093-.228-.402-1.143.088-2.382 0 0 .757-.243 2.48.924A8.64 8.64 0 0116 11.42c.766.004 1.537.104 2.258.303 1.722-1.167 2.477-.924 2.477-.924.492 1.239.183 2.154.09 2.382.578.63.927 1.433.927 2.417 0 3.461-2.107 4.224-4.113 4.447.323.279.61.828.61 1.668l-.01 2.474c0 .24.163.521.619.433A9.001 9.001 0 0016 7z" fill="white"/>
+        </svg>
+        <div class="flex-1 min-w-0">
+          <p class="text-sm font-medium text-gray-700">GitHub</p>
+          <p class="text-xs text-gray-400 truncate">github.com/ManabuSeki</p>
+        </div>
+        <!-- 矢印アイコン -->
+        <svg class="w-4 h-4 text-gray-400 flex-shrink-0" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M7.293 14.707a1 1 0 010-1.414L10.586 10 7.293 6.707a1 1 0 011.414-1.414l4 4a1 1 0 010 1.414l-4 4a1 1 0 01-1.414 0z" clip-rule="evenodd"/>
+        </svg>
+      </a>
+
+    </section>
+
+    <!-- =============================
+         セクション3: アクション
+         ============================= -->
+    <section class="px-6 pb-8 hidden">
+      <h2 class="text-xs font-semibold text-gray-400 uppercase tracking-widest mb-4 text-center">連絡先</h2>
+
+      <!-- 連絡先を保存ボタン (vCard) -->
+      <button
+        onclick="downloadVCard()"
+        class="w-full flex items-center justify-center gap-2 px-6 py-4 bg-orange-500 hover:bg-orange-600 active:bg-orange-700 active:scale-98 text-white font-semibold rounded-xl transition-all cursor-pointer"
+        aria-label="連絡先をスマートフォンに保存する"
+      >
+        <!-- 連絡先アイコン -->
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"/>
+          <circle cx="12" cy="7" r="4"/>
+          <path d="M16 11h6M19 8v6"/>
+        </svg>
+        連絡先を保存
+      </button>
+      <p class="text-xs text-gray-400 text-center mt-2">タップしてスマホの連絡先に追加できます</p>
+    </section>
+
+    <!-- フッター -->
+    <footer class="border-t border-gray-100 px-6 py-4 text-center">
+      <p class="text-xs text-gray-400">&copy; 2026 Manabu Seki</p>
+    </footer>
+
+  </main>
+
+  <!-- vCard 生成スクリプト -->
+  <script>
+    function downloadVCard() {
+      const vcard = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'FN:Manabu Seki',
+        'N:Seki;Manabu;;;',
+        'NICKNAME:関 学',
+        'ORG:株式会社MIXI',
+        'TITLE:ソフトウェアエンジニア',
+        'URL:https://github.com/ManabuSeki',
+        'X-SOCIALPROFILE;type=x:https://x.com/Gaku07jp',
+        'X-SOCIALPROFILE;type=mixi2:https://mixi.social/@gxue',
+        'NOTE:みてね事業本部 みてねプロダクト開発部',
+        'END:VCARD'
+      ].join('\r\n');
+
+      const blob = new Blob([vcard], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'manabu-seki.vcf';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+  </script>
+
+</body>
+</html>
